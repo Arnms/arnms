@@ -67,8 +67,8 @@
 ## 📫 Contact
 
 - **Email:** dlscjf323@gmail.com  
-- **Blog:** [Arnmstore](링크) (준비 중)  
-- **Resume:** [이력서 링크](링크)
+- **Blog:** [Arnmstore](https://arnm.tistory.com/)
+- **Resume:** [이력서 링크](https://www.notion.so/0-1-1a2d7aa8b4a08019bf75ff57d3169316)
 
 ---
 
